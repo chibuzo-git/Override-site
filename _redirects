@@ -9,3 +9,35 @@
 # Legacy urge article path seen by Google -> current preferred page
 /resources/urges/what-to-do-during-a-porn-urge.html /resources/what-to-do-during-a-porn-urge 301
 /resources/urges/what-to-do-during-a-porn-urge /resources/what-to-do-during-a-porn-urge 301
+
+# Dec 2026 consolidation: merged thin/overlapping pages into rewritten guides
+/resources/why-is-gooning-addictive.html /resources/how-to-stop-gooning 301
+/resources/why-is-gooning-addictive /resources/how-to-stop-gooning 301
+/resources/how-to-break-a-porn-urge.html /resources/what-to-do-during-a-porn-urge 301
+/resources/how-to-break-a-porn-urge /resources/what-to-do-during-a-porn-urge 301
+/blog/what-to-do-when-a-porn-urge-hits.html /resources/what-to-do-during-a-porn-urge 301
+/blog/what-to-do-when-a-porn-urge-hits /resources/what-to-do-during-a-porn-urge 301
+/blog/2026-10-04-first-60-seconds-porn-urge.html /resources/what-to-do-during-a-porn-urge 301
+/blog/2026-10-04-first-60-seconds-porn-urge /resources/what-to-do-during-a-porn-urge 301
+/blog/2026-06-25-90-second-rule.html /resources/what-to-do-during-a-porn-urge 301
+/blog/2026-06-25-90-second-rule /resources/what-to-do-during-a-porn-urge 301
+/resources/why-do-i-keep-relapsing.html /resources/how-to-stop-relapsing-to-porn 301
+/resources/why-do-i-keep-relapsing /resources/how-to-stop-relapsing-to-porn 301
+/resources/porn-relapse-after-30-days.html /resources/how-to-stop-relapsing-to-porn 301
+/resources/porn-relapse-after-30-days /resources/how-to-stop-relapsing-to-porn 301
+/resources/porn-relapse-at-night.html /resources/how-to-stop-watching-porn-at-night 301
+/resources/porn-relapse-at-night /resources/how-to-stop-watching-porn-at-night 301
+/resources/why-porn-urges-happen-at-night.html /resources/how-to-stop-watching-porn-at-night 301
+/resources/why-porn-urges-happen-at-night /resources/how-to-stop-watching-porn-at-night 301
+/blog/2026-06-25-relapse-prevention-2am.html /resources/how-to-stop-watching-porn-at-night 301
+/blog/2026-06-25-relapse-prevention-2am /resources/how-to-stop-watching-porn-at-night 301
+/blog/2026-10-04-phone-in-bed-relapse-pattern.html /resources/how-to-stop-watching-porn-at-night 301
+/blog/2026-10-04-phone-in-bed-relapse-pattern /resources/how-to-stop-watching-porn-at-night 301
+/resources/porn-recovery-timeline.html /resources/porn-withdrawal-symptoms 301
+/resources/porn-recovery-timeline /resources/porn-withdrawal-symptoms 301
+/resources/porn-use-out-of-control.html /resources/porn-addiction-help 301
+/resources/porn-use-out-of-control /resources/porn-addiction-help 301
+/resources/porn-blocker-without-account.html /resources/best-porn-blocker-app 301
+/resources/porn-blocker-without-account /resources/best-porn-blocker-app 301
+/blog/2026-06-27-porn-and-the-brain.html /resources/porn-withdrawal-symptoms 301
+/blog/2026-06-27-porn-and-the-brain /resources/porn-withdrawal-symptoms 301

@@ -303,6 +303,25 @@ section {
 .article-body a {
   color: var(--primary-light);
 }
+.article-body blockquote {
+  border-left: 3px solid var(--primary);
+  background: rgba(124, 58, 237, 0.06);
+  border-radius: 0 10px 10px 0;
+  padding: 16px 20px;
+  margin: 0 0 24px;
+}
+.article-body blockquote p {
+  margin: 0;
+  color: var(--text);
+  font-style: italic;
+}
+.article-body blockquote cite {
+  display: block;
+  margin-top: 8px;
+  font-size: 0.85rem;
+  color: var(--muted);
+  font-style: normal;
+}
 .callout {
   border: 1px solid var(--primary);
   background: rgba(124, 58, 237, 0.09);
@@ -803,7 +822,7 @@ section {
   padding: 4px 0 4px 20px;
   margin: 28px 0 34px;
 }
-.fast-answer strong {
+.fast-answer > strong {
   display: block;
   color: var(--text);
   margin-bottom: 5px;
