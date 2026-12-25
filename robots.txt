@@ -1,3 +1,26 @@
+# Search discovery. These rules do not grant special access through a CDN or WAF.
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: OAI-SearchBot
+User-agent: PerplexityBot
+User-agent: Claude-SearchBot
+Allow: /
+
+# User-requested retrieval (some fetchers may not use robots.txt).
+User-agent: ChatGPT-User
+User-agent: Perplexity-User
+User-agent: Claude-User
+Allow: /
+
+# Preserve the existing unrestricted training/other-use preference separately.
+# GPTBot and ClaudeBot concern training. Google-Extended also controls certain
+# Gemini training and grounding uses; it does not control Google Search.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+Allow: /
+
 User-agent: *
 Allow: /
+
 Sitemap: https://override-app.org/sitemap.xml
